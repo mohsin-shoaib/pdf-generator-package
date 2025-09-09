@@ -21,11 +21,11 @@
     "dynamic-forms",
     "pdf-lib"
   ],
-  "author": "Your Name",
+  "author": "Mohsin Shoaib",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/your-username/dynamic-forms.git",
+    "url": "https://github.com/mohsin-shoaib/pdf-generator-package.git",
     "directory": "packages/pdf-generator"
   },
   "dependencies": {
